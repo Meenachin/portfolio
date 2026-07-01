@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+body{
+  background:#050816;
+  color:white;
+  font-family:system-ui;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+.skill-card{
+  background: rgba(15,23,42,0.8);
+  border:1px solid rgba(139,92,246,0.2);
+  border-radius:20px;
+  padding:20px;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+
+  transition:0.4s;
+}
+
+.skill-card:hover{
+  transform:translateY(-5px);
+  border-color:#a855f7;
+  box-shadow:0 0 25px rgba(168,85,247,.4);
+}
+.skill-card{
+  background: rgba(15,23,42,.8);
+  border:1px solid rgba(139,92,246,.2);
+  border-radius:20px;
+  padding:35px;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:20px;
+
+  transition:.4s;
+}
+
+.skill-card:hover{
+  transform:translateY(-8px);
+  border-color:#a855f7;
+  box-shadow:0 0 25px rgba(168,85,247,.5);
+}
+button {
+  cursor: pointer;
+}
+.contact-input{
+  background: rgba(15,23,42,0.8);
+  border:1px solid rgba(139,92,246,.2);
+  border-radius:16px;
+  padding:16px;
+  color:white;
+  outline:none;
+  transition:.3s;
+}
+
+.contact-input:focus{
+  border-color:#a855f7;
+  box-shadow:0 0 20px rgba(168,85,247,.4);
+}
+.service-card{
+  background: rgba(15,23,42,.8);
+  border:1px solid rgba(139,92,246,.15);
+  border-radius:30px;
+  padding:35px;
+  transition:.4s;
+
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.service-card:hover{
+  transform:translateY(-10px);
+  border-color:#a855f7;
+  box-shadow:0 0 30px rgba(168,85,247,.4);
+}
+
+.service-card h2{
+  font-size:28px;
+  font-weight:700;
+}
+
+.service-card p{
+  color:#9ca3af;
+  line-height:1.8;
+}
+
+.icon-box{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:35px;
+
+  box-shadow:0 0 25px rgba(168,85,247,.5);
+}
+
+.arrow{
+  font-size:25px;
+  margin-top:auto;
+}
